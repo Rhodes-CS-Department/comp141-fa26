@@ -1,0 +1,16 @@
+{
+  "name": "Project 9",
+  "endpoint": "<#endpoint#>/project09",
+  "src": [
+    "P9.ipynb",
+    "memory.py"
+  ],
+  "tests": {
+      "tests/q*.py": "ok_test"
+  },
+  "protocols": [
+      "file_contents",
+      "grading",
+      "backup"
+  ]
+}
